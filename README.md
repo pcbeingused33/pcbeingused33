@@ -3,7 +3,7 @@
 Remote from Santo Domingo, DR (UTC−4). I fix bugs in other teams' codebases: reproduce,
 write a failing test, fix, and take it through review until it is merged.
 
-**2,289 merged pull requests in 465+ repositories** (100+ with over 10k★) —
+**3,019 merged pull requests in 588 repositories** (118 with over 10k★) —
 [searchable merge log](https://portfolio-alexgonzalez33.vercel.app)
 
 Merged into Tailscale, ByteDance's deer-flow, RAGFlow, LiteLLM, Remotion, Payload CMS, Symfony,
